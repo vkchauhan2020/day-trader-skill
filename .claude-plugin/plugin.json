@@ -1,21 +1,23 @@
 {
-  "name": "day-trader-skill",
-  "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-  "version": "2.0.0",
+  "name": "india-day-trader-skill",
+  "description": "11 Claude skills for intraday trading on NSE/BSE: NIFTY, BANKNIFTY and SENSEX long options and NSE stocks. Scan, read NSE filings, time the entry, fix the stop and targets, replay the setup, size in lots to a rupee cap, check every SEBI/NSE and desk rule, and print a manual order ticket. Nothing places an order.",
+  "version": "2.0.0-india.1",
   "author": {
-    "name": "Jake Schincariol",
-    "url": "https://opusjake.ai"
+    "name": "Vivek Kumar Chauhan (India port); original by Jake Schincariol",
+    "url": "https://github.com/vkchauhan2020"
   },
-  "homepage": "https://github.com/Jakeschincariol/day-trader-skill",
-  "repository": "https://github.com/Jakeschincariol/day-trader-skill",
+  "homepage": "https://github.com/vkchauhan2020/day-trader-skill",
+  "repository": "https://github.com/vkchauhan2020/day-trader-skill",
   "license": "MIT",
   "keywords": [
     "claude-code",
     "claude-skills",
-    "day-trading",
-    "stock-market",
-    "backtesting",
-    "opening-range-breakout",
+    "nse",
+    "bse",
+    "nifty",
+    "banknifty",
+    "index-options",
+    "intraday",
     "paper-trading"
   ],
   "skills": "./"
